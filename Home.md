@@ -1,1 +1,1 @@
-Welcome to the SGD240-Ball-Game wiki!
+Wiki documentation of my SGD240 task 3
